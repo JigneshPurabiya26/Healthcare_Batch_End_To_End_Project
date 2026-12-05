@@ -4,7 +4,7 @@
 		"annotations": [],
 		"type": "PostgreSqlV2",
 		"typeProperties": {
-			"server": "ep-patient-wildflower-bie0pn5l-pooler.c-5.ap-southeast-1.aws.neon.tech",
+			"server": "ep-dry-king-be7swb1n-pooler.c-9.us-east-2.aws.neon.tech",
 			"port": 5432,
 			"database": "neondb",
 			"username": "neondb_owner",
