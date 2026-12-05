@@ -1,0 +1,23 @@
+{
+	"name": "healthcare_de_AzureSqlDatabase",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "healthcare-de-server.database.windows.net",
+			"database": "heathcare-sql-db",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "admin-jignesh",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "HealthCare_KeyVault",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "healthcare-azure-sql-db-password"
+			}
+		}
+	}
+}
