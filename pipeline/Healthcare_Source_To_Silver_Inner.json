@@ -28,7 +28,7 @@
 						"referenceName": "Healthcare_Table_List_AzureSqlTable1",
 						"type": "DatasetReference"
 					},
-					"firstRowOnly": false
+					"firstRowOnly": true
 				}
 			}
 		],
