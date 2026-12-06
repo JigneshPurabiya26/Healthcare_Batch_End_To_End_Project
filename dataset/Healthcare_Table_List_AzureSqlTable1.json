@@ -1,0 +1,12 @@
+{
+	"name": "Healthcare_Table_List_AzureSqlTable1",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "healthcare_de_AzureSqlDatabase",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": []
+	}
+}
